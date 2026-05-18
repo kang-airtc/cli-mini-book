@@ -1,5 +1,7 @@
 # 第03章 从空目录到第一个Node CLI
 
+> 作者：**光谷老亢**　|　源码地址：[https://github.com/kang-airtc/cli-mini-book](https://github.com/kang-airtc/cli-mini-book)
+
 读者多半已经用 Node.js 写过一些工具脚本，运行方式是 `node my-script.js`。把同样的逻辑改造成可全局调用的 CLI，需要做的事情并不多，但每一步都对应一个具体的约定：package.json 里的 bin 字段、入口文件顶部的 shebang、commander 的子命令注册、TypeScript 的编译产物路径、npm install -g . 做本地链接。下文按这一顺序，从空目录起步搭出 agent-cli-demo 仓库里 my-agent-node-cli 子项目的最小骨架。
 
 ## 3.1 从脚本到CLI的边界

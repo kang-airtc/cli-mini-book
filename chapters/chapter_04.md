@@ -1,5 +1,7 @@
 # 第04章 发布到npmjs让世界装上
 
+> 作者：**光谷老亢**　|　源码地址：[https://github.com/kang-airtc/cli-mini-book](https://github.com/kang-airtc/cli-mini-book)
+
 上一章结束时，my-agent 已经能在本机通过 `npm install -g .` 全局调用。但这条命令依赖项目目录的物理位置，无法让别的开发者复用。要让任意一台联网的电脑都能 `npm install -g my-agent-node-cli` 装上，需要把这份代码推送到 npm 公共注册表。这一过程操作量不大，但每一步都涉及不可撤销的副作用：账号公开、包名抢占、版本号永久占用。下文按账号准备、发布前自检、首次发布、验证四个阶段展开。
 
 ## 4.1 账号与登录

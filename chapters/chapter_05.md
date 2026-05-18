@@ -1,5 +1,7 @@
 # 第05章 让CLI长得像Claude Code
 
+> 作者：**光谷老亢**　|　源码地址：[https://github.com/kang-airtc/cli-mini-book](https://github.com/kang-airtc/cli-mini-book)
+
 第 3、4 两章解决了“能跑、能装”的问题，但实际工程里这远远不够。一份成熟的 Agent CLI 应当具备清晰的子命令分组、统一的全局选项、可预测的退出码、以及人类可读与机器可解析两种输出模式。下文以 OpenCode、Claude Code 的命令布局为参照，把 my-agent-node-cli 扩展为一个布局规范、Agent 友好的 CLI。
 
 ## 5.1 子命令布局的设计

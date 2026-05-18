@@ -1,5 +1,7 @@
 # 第02章 一行安装命令背后发生了什么
 
+> 作者：**光谷老亢**　|　源码地址：[https://github.com/kang-airtc/cli-mini-book](https://github.com/kang-airtc/cli-mini-book)
+
 读者敲下 `npm install -g claude-code` 或 `curl -fsSL https://opencode.ai/install | bash` 之后，几秒钟过去，终端里就能直接调用一个全新命令。这中间发生的事情远比表面看起来复杂：包从哪里下载、解压到了哪个目录、为什么以后在任何目录都能调用、卸载时要清理哪些痕迹。下文把这两条分发渠道的关键环节拆开，便于读者后续设计自己的 CLI 时做出合理选择。
 
 ## 2.1 npm渠道的安装路径

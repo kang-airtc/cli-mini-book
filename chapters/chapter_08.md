@@ -1,5 +1,7 @@
 # 第08章 把wheel挂上GitHub Releases
 
+> 作者：**光谷老亢**　|　源码地址：[https://github.com/kang-airtc/cli-mini-book](https://github.com/kang-airtc/cli-mini-book)
+
 上一章产出了一份 my_agent_python_cli-1.0.0-py3-none-any.whl，但它还只是本机的一个文件。要让别人安装，需要给它一个稳定、可访问的 HTTPS 地址。最直接的两条路径是 PyPI 与 GitHub Releases。PyPI 是 Python 生态的中央仓库，类似 npmjs；GitHub Releases 则是任意 Git 仓库的版本标签下挂资产文件。本章选 GitHub Releases，原因有三：私有项目可以挂在私有仓库、不需要 PyPI 账号与审核、与 Git 标签天然绑定便于追溯。
 
 ## 8.1 Release的概念结构

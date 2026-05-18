@@ -1,5 +1,7 @@
 # 第06章 换Python重做一遍click与rich
 
+> 作者：**光谷老亢**　|　源码地址：[https://github.com/kang-airtc/cli-mini-book](https://github.com/kang-airtc/cli-mini-book)
+
 前五章用 Node.js 搭出了一个布局完整、可发布到 npmjs 的 Agent CLI。读者可能要问：同样的能力换成 Python 实现会有什么不同。答案是核心思路完全一致，但每一步的工具与术语会切换到 Python 生态：commander 换成 click，npm 换成 pip，bin 字段换成 entry_points，npm registry 换成 PyPI（Python Package Index，Python 软件包索引）。下文基于 agent-cli-demo 仓库里 my-agent-python-cli 子项目，把这套替换过程走一遍。
 
 ## 6.1 Python生态的CLI约定

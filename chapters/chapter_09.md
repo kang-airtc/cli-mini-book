@@ -1,5 +1,7 @@
 # 第09章 写好install.sh让用户一行装上
 
+> 作者：**光谷老亢**　|　源码地址：[https://github.com/kang-airtc/cli-mini-book](https://github.com/kang-airtc/cli-mini-book)
+
 读者可能会对 `curl -fsSL https://opencode.ai/install | bash` 这种安装方式感到不安：把一段未经审查的远端脚本直接交给 Shell 执行，看起来风险很大。事实是，无论 Homebrew、rustup、nvm 还是 Claude Code，几乎所有现代 Agent CLI 都把 curl 管道脚本作为对外的主要安装入口。原因不在于安全侥幸，而在于一份认真编写的 install.sh 能极大降低用户的接入摩擦。本章基于 agent-cli-demo 仓库的 install.sh，拆解一份生产级安装脚本的全部要素，并把课程现场踩过的实际问题逐一展开。
 
 ## 9.1 安装脚本的核心职责

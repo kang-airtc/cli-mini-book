@@ -1,5 +1,7 @@
 # 第10章 把Agent装进CLI
 
+> 作者：**光谷老亢**　|　源码地址：[https://github.com/kang-airtc/cli-mini-book](https://github.com/kang-airtc/cli-mini-book)
+
 走完前九章，读者手里已经有一份能用 npm 与 curl 两种渠道分发、布局规范、Agent 友好的命令行工具。但严格来说，目前这份 CLI 还只是一个壳子：它有完整的命令树、漂亮的输出、稳定的退出码，唯独没有 Agent 的能力。这一章把第 1 章提出的问题接续完整：现在 CLI 已经准备好了，下一步如何把真正的 Agent 能力装进去。
 
 ## 10.1 三条升级路径

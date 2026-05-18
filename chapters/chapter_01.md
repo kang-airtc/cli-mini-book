@@ -1,5 +1,7 @@
 # 第01章 Agent时代为什么还要CLI
 
+> 作者：**光谷老亢**　|　源码地址：[https://github.com/kang-airtc/cli-mini-book](https://github.com/kang-airtc/cli-mini-book)
+
 打开任何一台开发者的电脑，Claude Code、OpenCode、Codex、Gemini CLI 这些 AI 编程助手都以同一种形态存在，即终端里一个可执行命令。在浏览器插件、桌面应用和 IDE 集成都已成熟的今天，头部 Agent 产品不约而同地选择了命令行接口（Command Line Interface，CLI）作为主分发形态。这不是历史惯性，而是 Agent 与外部系统协作模式的必然结果。
 
 理解这一选择背后的逻辑，是设计自己的 Agent CLI 之前必须看清的前提。下文先定位 CLI 在 Agent 生态中的具体角色，再回顾命令行工具四十年的演化主线，最后通过一组对比说明 CLI 形态与 Web 服务在被程序编排时的差异。

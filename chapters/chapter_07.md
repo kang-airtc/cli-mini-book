@@ -1,5 +1,7 @@
 # 第07章 打包成whl文件
 
+> 作者：**光谷老亢**　|　源码地址：[https://github.com/kang-airtc/cli-mini-book](https://github.com/kang-airtc/cli-mini-book)
+
 Node 项目走 `npm publish` 一步到位，Python 项目则需要先把源码打成一个产物再考虑分发。这个产物在 Python 生态里有两种形式：源码分发包（sdist，扩展名为 .tar.gz）与轮子分发包（wheel，扩展名为 .whl）。绝大多数现代 Agent CLI 选择 wheel，因为它在安装时不需要构建步骤、跨平台兼容性强、文件名包含完整的环境约束。下文从 wheel 的概念入手，演示如何把上一章实现的 my-agent-python-cli 打包成一个 .whl 文件，并在本地验证安装。
 
 ## 7.1 wheel是什么
