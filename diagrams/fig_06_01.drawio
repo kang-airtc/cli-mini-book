@@ -1,0 +1,41 @@
+<mxfile><diagram name="Page-1" id="page-1"><mxGraphModel><root><mxCell id="0"/><mxCell id="1" parent="0"/><mxCell id="title" value="Node bin 字段与 Python entry_points 概念对照" style="text;html=1;align=center;fontSize=14;fontStyle=1;fontColor=#333333;" vertex="1" parent="1">
+  <mxGeometry x="100" y="20" width="600" height="30" as="geometry"/>
+</mxCell>
+
+<mxCell id="node_box" value="Node.js" style="swimlane;startSize=30;fillColor=#dae8fc;strokeColor=#6c8ebf;fontColor=#333333;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+  <mxGeometry x="40" y="80" width="360" height="380" as="geometry"/>
+</mxCell>
+<mxCell id="n_decl" value="package.json&#xa;{ &quot;bin&quot;: { &quot;my-agent&quot;: &quot;./dist/cli.js&quot; } }" style="rounded=1;whiteSpace=wrap;fillColor=#E8F4FD;strokeColor=#4A4A4A;fontColor=#333333;fontSize=11;fontFamily=Courier New;" vertex="1" parent="node_box">
+  <mxGeometry x="30" y="50" width="300" height="60" as="geometry"/>
+</mxCell>
+<mxCell id="n_arrow" value="↓ npm install -g ." style="text;html=1;align=center;fontSize=11;fontColor=#666666;" vertex="1" parent="node_box">
+  <mxGeometry x="30" y="125" width="300" height="30" as="geometry"/>
+</mxCell>
+<mxCell id="n_link" value="prefix/bin/my-agent&#xa;（软链接 → ./dist/cli.js）" style="rounded=1;whiteSpace=wrap;fillColor=#E8F4FD;strokeColor=#4A4A4A;fontColor=#333333;fontSize=11;fontFamily=Courier New;" vertex="1" parent="node_box">
+  <mxGeometry x="30" y="170" width="300" height="60" as="geometry"/>
+</mxCell>
+<mxCell id="n_arrow2" value="↓ Shell 命中 PATH" style="text;html=1;align=center;fontSize=11;fontColor=#666666;" vertex="1" parent="node_box">
+  <mxGeometry x="30" y="245" width="300" height="30" as="geometry"/>
+</mxCell>
+<mxCell id="n_run" value="my-agent hello" style="rounded=1;whiteSpace=wrap;fillColor=#fff2cc;strokeColor=#d6b656;fontColor=#333333;fontSize=12;fontStyle=1;fontFamily=Courier New;" vertex="1" parent="node_box">
+  <mxGeometry x="30" y="290" width="300" height="50" as="geometry"/>
+</mxCell>
+
+<mxCell id="py_box" value="Python" style="swimlane;startSize=30;fillColor=#dae8fc;strokeColor=#6c8ebf;fontColor=#333333;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+  <mxGeometry x="440" y="80" width="360" height="380" as="geometry"/>
+</mxCell>
+<mxCell id="p_decl" value="setup.py&#xa;entry_points={'console_scripts':&#xa;  ['my-agent-py=src.cli:cli']}" style="rounded=1;whiteSpace=wrap;fillColor=#E8F4FD;strokeColor=#4A4A4A;fontColor=#333333;fontSize=11;fontFamily=Courier New;" vertex="1" parent="py_box">
+  <mxGeometry x="30" y="50" width="300" height="60" as="geometry"/>
+</mxCell>
+<mxCell id="p_arrow" value="↓ pip install ." style="text;html=1;align=center;fontSize=11;fontColor=#666666;" vertex="1" parent="py_box">
+  <mxGeometry x="30" y="125" width="300" height="30" as="geometry"/>
+</mxCell>
+<mxCell id="p_link" value="bin/my-agent-py&#xa;（包装脚本 → src.cli:cli）" style="rounded=1;whiteSpace=wrap;fillColor=#E8F4FD;strokeColor=#4A4A4A;fontColor=#333333;fontSize=11;fontFamily=Courier New;" vertex="1" parent="py_box">
+  <mxGeometry x="30" y="170" width="300" height="60" as="geometry"/>
+</mxCell>
+<mxCell id="p_arrow2" value="↓ Shell 命中 PATH" style="text;html=1;align=center;fontSize=11;fontColor=#666666;" vertex="1" parent="py_box">
+  <mxGeometry x="30" y="245" width="300" height="30" as="geometry"/>
+</mxCell>
+<mxCell id="p_run" value="my-agent-py hello" style="rounded=1;whiteSpace=wrap;fillColor=#fff2cc;strokeColor=#d6b656;fontColor=#333333;fontSize=12;fontStyle=1;fontFamily=Courier New;" vertex="1" parent="py_box">
+  <mxGeometry x="30" y="290" width="300" height="50" as="geometry"/>
+</mxCell></root></mxGraphModel></diagram></mxfile>

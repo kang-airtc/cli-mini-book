@@ -1,0 +1,74 @@
+<mxfile><diagram name="Page-1" id="page-1"><mxGraphModel><root><mxCell id="0"/><mxCell id="1" parent="0"/><mxCell id="title" value="install.sh 常见报错的定位流程" style="text;html=1;align=center;fontSize=14;fontStyle=1;fontColor=#333333;" vertex="1" parent="1">
+  <mxGeometry x="200" y="20" width="320" height="30" as="geometry"/>
+</mxCell>
+
+<mxCell id="err" value="报错现象" style="rounded=1;whiteSpace=wrap;fillColor=#f8cecc;strokeColor=#b85450;fontColor=#333333;fontSize=13;fontStyle=1;" vertex="1" parent="1">
+  <mxGeometry x="320" y="80" width="160" height="50" as="geometry"/>
+</mxCell>
+
+<mxCell id="b1" value="Permission denied" style="rounded=1;whiteSpace=wrap;fillColor=#dae8fc;strokeColor=#6c8ebf;fontColor=#333333;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+  <mxGeometry x="40" y="180" width="200" height="50" as="geometry"/>
+</mxCell>
+<mxCell id="b2" value="command not found" style="rounded=1;whiteSpace=wrap;fillColor=#dae8fc;strokeColor=#6c8ebf;fontColor=#333333;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+  <mxGeometry x="300" y="180" width="200" height="50" as="geometry"/>
+</mxCell>
+<mxCell id="b3" value="ModuleNotFoundError" style="rounded=1;whiteSpace=wrap;fillColor=#dae8fc;strokeColor=#6c8ebf;fontColor=#333333;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+  <mxGeometry x="560" y="180" width="200" height="50" as="geometry"/>
+</mxCell>
+
+<mxCell id="c1" value="id -u&#xa;ls -la 安装目录" style="rounded=1;whiteSpace=wrap;fillColor=#E8F4FD;strokeColor=#4A4A4A;fontColor=#333333;fontSize=11;fontFamily=Courier New;" vertex="1" parent="1">
+  <mxGeometry x="40" y="290" width="200" height="50" as="geometry"/>
+</mxCell>
+<mxCell id="c2" value="echo $PATH&#xa;ls ~/.local/bin" style="rounded=1;whiteSpace=wrap;fillColor=#E8F4FD;strokeColor=#4A4A4A;fontColor=#333333;fontSize=11;fontFamily=Courier New;" vertex="1" parent="1">
+  <mxGeometry x="300" y="290" width="200" height="50" as="geometry"/>
+</mxCell>
+<mxCell id="c3" value="unzip -l xxx.whl" style="rounded=1;whiteSpace=wrap;fillColor=#E8F4FD;strokeColor=#4A4A4A;fontColor=#333333;fontSize=11;fontFamily=Courier New;" vertex="1" parent="1">
+  <mxGeometry x="560" y="290" width="200" height="50" as="geometry"/>
+</mxCell>
+
+<mxCell id="f1" value="加 --user 或 sudo" style="rounded=1;whiteSpace=wrap;fillColor=#fff2cc;strokeColor=#d6b656;fontColor=#333333;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+  <mxGeometry x="40" y="400" width="200" height="50" as="geometry"/>
+</mxCell>
+<mxCell id="f2" value="export PATH= 追加" style="rounded=1;whiteSpace=wrap;fillColor=#fff2cc;strokeColor=#d6b656;fontColor=#333333;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+  <mxGeometry x="300" y="400" width="200" height="50" as="geometry"/>
+</mxCell>
+<mxCell id="f3" value="修 setup.py packages" style="rounded=1;whiteSpace=wrap;fillColor=#fff2cc;strokeColor=#d6b656;fontColor=#333333;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+  <mxGeometry x="560" y="400" width="200" height="50" as="geometry"/>
+</mxCell>
+
+<mxCell id="l_root" value="收集证据" style="text;html=1;align=center;fontSize=11;fontColor=#666666;fontStyle=2;" vertex="1" parent="1">
+  <mxGeometry x="20" y="255" width="120" height="20" as="geometry"/>
+</mxCell>
+<mxCell id="l_fix" value="对应修法" style="text;html=1;align=center;fontSize=11;fontColor=#666666;fontStyle=2;" vertex="1" parent="1">
+  <mxGeometry x="20" y="365" width="120" height="20" as="geometry"/>
+</mxCell>
+
+<mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;exitX=0.25;exitY=1;entryX=0.5;entryY=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#666666;" edge="1" parent="1" source="err" target="b1">
+  <mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="e2" style="edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;entryX=0.5;entryY=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#666666;" edge="1" parent="1" source="err" target="b2">
+  <mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="e3" style="edgeStyle=orthogonalEdgeStyle;exitX=0.75;exitY=1;entryX=0.5;entryY=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#666666;" edge="1" parent="1" source="err" target="b3">
+  <mxGeometry relative="1" as="geometry"/>
+</mxCell>
+
+<mxCell id="e4" style="edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;entryX=0.5;entryY=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#666666;" edge="1" parent="1" source="b1" target="c1">
+  <mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="e5" style="edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;entryX=0.5;entryY=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#666666;" edge="1" parent="1" source="b2" target="c2">
+  <mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="e6" style="edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;entryX=0.5;entryY=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#666666;" edge="1" parent="1" source="b3" target="c3">
+  <mxGeometry relative="1" as="geometry"/>
+</mxCell>
+
+<mxCell id="e7" style="edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;entryX=0.5;entryY=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#666666;" edge="1" parent="1" source="c1" target="f1">
+  <mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="e8" style="edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;entryX=0.5;entryY=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#666666;" edge="1" parent="1" source="c2" target="f2">
+  <mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="e9" style="edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;entryX=0.5;entryY=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#666666;" edge="1" parent="1" source="c3" target="f3">
+  <mxGeometry relative="1" as="geometry"/>
+</mxCell></root></mxGraphModel></diagram></mxfile>

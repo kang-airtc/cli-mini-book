@@ -1,0 +1,47 @@
+title: Agent CLI 实战：从脚本到可发布的命令行工具
+author: 待填写
+publisher: 清华大学出版社
+type: technical
+template: tsinghua
+created: '2026-05-15'
+chapters:
+- id: '01'
+  title: Agent时代为什么还要CLI
+  status: not_started
+  file: chapters/chapter_01.md
+- id: '02'
+  title: 一行安装命令背后发生了什么
+  status: not_started
+  file: chapters/chapter_02.md
+- id: '03'
+  title: 从空目录到第一个Node CLI
+  status: not_started
+  file: chapters/chapter_03.md
+- id: '04'
+  title: 发布到npmjs让世界装上
+  status: not_started
+  file: chapters/chapter_04.md
+- id: '05'
+  title: 让CLI长得像Claude Code
+  status: not_started
+  file: chapters/chapter_05.md
+- id: '06'
+  title: 换Python重做一遍click与rich
+  status: not_started
+  file: chapters/chapter_06.md
+- id: '07'
+  title: 打包成whl文件
+  status: not_started
+  file: chapters/chapter_07.md
+- id: '08'
+  title: 把wheel挂上GitHub Releases
+  status: not_started
+  file: chapters/chapter_08.md
+- id: 09
+  title: 写好install.sh让用户一行装上
+  status: not_started
+  file: chapters/chapter_09.md
+- id: '10'
+  title: 把Agent装进CLI
+  status: not_started
+  file: chapters/chapter_10.md

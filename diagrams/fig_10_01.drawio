@@ -1,0 +1,56 @@
+<mxfile><diagram name="Page-1" id="page-1"><mxGraphModel><root><mxCell id="0"/><mxCell id="1" parent="0"/><mxCell id="title" value="从普通 CLI 升级为 Agent 工具的三条路径" style="text;html=1;align=center;fontSize=14;fontStyle=1;fontColor=#333333;" vertex="1" parent="1">
+  <mxGeometry x="160" y="20" width="400" height="30" as="geometry"/>
+</mxCell>
+
+<mxCell id="cli" value="my-agent CLI&#xa;（含子命令、JSON 输出、稳定退出码）" style="rounded=1;whiteSpace=wrap;fillColor=#fff2cc;strokeColor=#d6b656;fontColor=#333333;fontSize=13;fontStyle=1;" vertex="1" parent="1">
+  <mxGeometry x="260" y="90" width="240" height="70" as="geometry"/>
+</mxCell>
+
+<mxCell id="p1" value="路径 1&#xa;被 Agent 当工具调用" style="swimlane;startSize=30;fillColor=#dae8fc;strokeColor=#6c8ebf;fontColor=#333333;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+  <mxGeometry x="40" y="240" width="220" height="200" as="geometry"/>
+</mxCell>
+<mxCell id="p1a" value="settings.json 注册" style="rounded=1;whiteSpace=wrap;fillColor=#E8F4FD;strokeColor=#4A4A4A;fontColor=#333333;fontSize=11;" vertex="1" parent="p1">
+  <mxGeometry x="20" y="50" width="180" height="40" as="geometry"/>
+</mxCell>
+<mxCell id="p1b" value="--output json 输出" style="rounded=1;whiteSpace=wrap;fillColor=#E8F4FD;strokeColor=#4A4A4A;fontColor=#333333;fontSize=11;" vertex="1" parent="p1">
+  <mxGeometry x="20" y="100" width="180" height="40" as="geometry"/>
+</mxCell>
+<mxCell id="p1c" value="退出码语义稳定" style="rounded=1;whiteSpace=wrap;fillColor=#E8F4FD;strokeColor=#4A4A4A;fontColor=#333333;fontSize=11;" vertex="1" parent="p1">
+  <mxGeometry x="20" y="150" width="180" height="40" as="geometry"/>
+</mxCell>
+
+<mxCell id="p2" value="路径 2&#xa;内嵌大模型" style="swimlane;startSize=30;fillColor=#dae8fc;strokeColor=#6c8ebf;fontColor=#333333;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+  <mxGeometry x="280" y="240" width="220" height="200" as="geometry"/>
+</mxCell>
+<mxCell id="p2a" value="加 chat 子命令" style="rounded=1;whiteSpace=wrap;fillColor=#E8F4FD;strokeColor=#4A4A4A;fontColor=#333333;fontSize=11;" vertex="1" parent="p2">
+  <mxGeometry x="20" y="50" width="180" height="40" as="geometry"/>
+</mxCell>
+<mxCell id="p2b" value="调 SDK 流式输出" style="rounded=1;whiteSpace=wrap;fillColor=#E8F4FD;strokeColor=#4A4A4A;fontColor=#333333;fontSize=11;" vertex="1" parent="p2">
+  <mxGeometry x="20" y="100" width="180" height="40" as="geometry"/>
+</mxCell>
+<mxCell id="p2c" value="环境变量管 API key" style="rounded=1;whiteSpace=wrap;fillColor=#E8F4FD;strokeColor=#4A4A4A;fontColor=#333333;fontSize=11;" vertex="1" parent="p2">
+  <mxGeometry x="20" y="150" width="180" height="40" as="geometry"/>
+</mxCell>
+
+<mxCell id="p3" value="路径 3&#xa;双形态共生" style="swimlane;startSize=30;fillColor=#dae8fc;strokeColor=#6c8ebf;fontColor=#333333;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+  <mxGeometry x="520" y="240" width="220" height="200" as="geometry"/>
+</mxCell>
+<mxCell id="p3a" value="业务逻辑剥离" style="rounded=1;whiteSpace=wrap;fillColor=#E8F4FD;strokeColor=#4A4A4A;fontColor=#333333;fontSize=11;" vertex="1" parent="p3">
+  <mxGeometry x="20" y="50" width="180" height="40" as="geometry"/>
+</mxCell>
+<mxCell id="p3b" value="人/机两层渲染" style="rounded=1;whiteSpace=wrap;fillColor=#E8F4FD;strokeColor=#4A4A4A;fontColor=#333333;fontSize=11;" vertex="1" parent="p3">
+  <mxGeometry x="20" y="100" width="180" height="40" as="geometry"/>
+</mxCell>
+<mxCell id="p3c" value="schema 版本与 dry-run" style="rounded=1;whiteSpace=wrap;fillColor=#E8F4FD;strokeColor=#4A4A4A;fontColor=#333333;fontSize=11;" vertex="1" parent="p3">
+  <mxGeometry x="20" y="150" width="180" height="40" as="geometry"/>
+</mxCell>
+
+<mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;exitX=0.25;exitY=1;entryX=0.5;entryY=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#666666;" edge="1" parent="1" source="cli" target="p1">
+  <mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="e2" style="edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;entryX=0.5;entryY=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#666666;" edge="1" parent="1" source="cli" target="p2">
+  <mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="e3" style="edgeStyle=orthogonalEdgeStyle;exitX=0.75;exitY=1;entryX=0.5;entryY=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#666666;" edge="1" parent="1" source="cli" target="p3">
+  <mxGeometry relative="1" as="geometry"/>
+</mxCell></root></mxGraphModel></diagram></mxfile>

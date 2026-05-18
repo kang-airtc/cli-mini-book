@@ -1,0 +1,43 @@
+<mxfile><diagram name="Page-1" id="page-1"><mxGraphModel><root><mxCell id="0"/><mxCell id="1" parent="0"/><mxCell id="title" value="pip install 从 GitHub Release 安装的端到端链路" style="text;html=1;align=center;fontSize=14;fontStyle=1;fontColor=#333333;" vertex="1" parent="1">
+  <mxGeometry x="100" y="20" width="600" height="30" as="geometry"/>
+</mxCell>
+
+<mxCell id="cmd" value="pip install https://github.com/.../v1.0.0/my_agent-1.0.0-py3-none-any.whl" style="rounded=1;whiteSpace=wrap;fillColor=#fff2cc;strokeColor=#d6b656;fontColor=#333333;fontSize=11;fontStyle=1;fontFamily=Courier New;" vertex="1" parent="1">
+  <mxGeometry x="60" y="90" width="680" height="50" as="geometry"/>
+</mxCell>
+
+<mxCell id="gh" value="GitHub Release 服务&#xa;返回 wheel 二进制" style="rounded=1;whiteSpace=wrap;fillColor=#dae8fc;strokeColor=#6c8ebf;fontColor=#333333;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+  <mxGeometry x="60" y="200" width="200" height="60" as="geometry"/>
+</mxCell>
+
+<mxCell id="pip" value="pip&#xa;校验 + 解压 wheel" style="rounded=1;whiteSpace=wrap;fillColor=#E8F4FD;strokeColor=#4A4A4A;fontColor=#333333;fontSize=12;" vertex="1" parent="1">
+  <mxGeometry x="300" y="200" width="200" height="60" as="geometry"/>
+</mxCell>
+
+<mxCell id="sp" value="site-packages&#xa;拷贝 src/" style="rounded=1;whiteSpace=wrap;fillColor=#E8F4FD;strokeColor=#4A4A4A;fontColor=#333333;fontSize=12;" vertex="1" parent="1">
+  <mxGeometry x="540" y="200" width="200" height="60" as="geometry"/>
+</mxCell>
+
+<mxCell id="bin" value="生成 bin/my-agent-py 包装脚本" style="rounded=1;whiteSpace=wrap;fillColor=#E8F4FD;strokeColor=#4A4A4A;fontColor=#333333;fontSize=12;" vertex="1" parent="1">
+  <mxGeometry x="300" y="320" width="200" height="60" as="geometry"/>
+</mxCell>
+
+<mxCell id="done" value="my-agent-py 全局可用" style="rounded=1;whiteSpace=wrap;fillColor=#fff2cc;strokeColor=#d6b656;fontColor=#333333;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+  <mxGeometry x="300" y="440" width="200" height="60" as="geometry"/>
+</mxCell>
+
+<mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;entryX=0.5;entryY=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#666666;" edge="1" parent="1" source="cmd" target="pip">
+  <mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="e2" style="edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;entryX=0;entryY=0.5;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#666666;" edge="1" parent="1" source="gh" target="pip">
+  <mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="e3" style="edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;entryX=0;entryY=0.5;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#666666;" edge="1" parent="1" source="pip" target="sp">
+  <mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="e4" style="edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;entryX=0.5;entryY=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#666666;" edge="1" parent="1" source="pip" target="bin">
+  <mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<mxCell id="e5" style="edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;entryX=0.5;entryY=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#666666;" edge="1" parent="1" source="bin" target="done">
+  <mxGeometry relative="1" as="geometry"/>
+</mxCell></root></mxGraphModel></diagram></mxfile>
